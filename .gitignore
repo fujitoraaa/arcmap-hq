@@ -1,0 +1,15 @@
+# Security: NEVER push your private keys
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Hardhat Build Files
+artifacts/
+cache/
+typechain-types/
+
+# System Files
+.DS_Store
+Thumbs.db
